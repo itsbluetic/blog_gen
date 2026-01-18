@@ -1,0 +1,21 @@
+# Blog Automation System Dependencies
+
+# OpenAI API (GPT-4, DALL-E)
+openai>=1.0.0
+
+# Web Scraping
+beautifulsoup4>=4.12.0
+httpx>=0.25.0
+lxml>=4.9.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# CLI & Output
+rich>=13.0.0
+typer>=0.9.0
+
+# Async support
+anyio>=4.0.0
